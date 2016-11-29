@@ -1,3 +1,1 @@
-> > > > Welcome to the manshe wiki!
-
-***
+1
